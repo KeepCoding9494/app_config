@@ -1,5 +1,11 @@
 {
     "com.guide.quick.map.gps":{
         "protect":true
-    }
+    },
+    "com.locationcamera.guide.MapLocation": {
+    "protect": true
+  },
+    "com.gps.locteam": {
+    "protect": true
+  }
 }
